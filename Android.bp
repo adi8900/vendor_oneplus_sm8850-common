@@ -10387,6 +10387,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libsensor",
+                "libbinder",
                 "libutils",
                 "libc++",
                 "libc",

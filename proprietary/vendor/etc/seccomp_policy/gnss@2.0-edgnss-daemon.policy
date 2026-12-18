@@ -23,3 +23,10 @@ sigaltstack: 1
 fdatasync: 1
 uname: 1
 getrlimit: 1
+
+#ifdef OPLUS_FEATURE_GPS_PRECISE_LOCATION
+# Xuxiang@CONNECTIVITY.GPS.PRECISE.LOCATION, 2026/09/20, Add for high precise location
+# Allow Tencent NTRIP client (libtxntripclient) under edgnss-daemon
+rt_tgsigqueueinfo: 1
+sysinfo: 1
+#endif OPLUS_FEATURE_GPS_PRECISE_LOCATION

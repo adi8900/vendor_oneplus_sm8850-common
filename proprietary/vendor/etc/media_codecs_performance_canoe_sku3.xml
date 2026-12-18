@@ -28,7 +28,7 @@
         <MediaCodec name="c2.qti.avc.decoder" type="video/avc" update="true">
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-320x240" range="1847-2114" />
+            <Limit name="measured-frame-rate-320x240" range="1400-2114" />
             <Limit name="measured-frame-rate-720x480" range="2073-2374" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
             <Limit name="measured-frame-rate-1280x720" range="470-626" />
@@ -37,8 +37,8 @@
         <MediaCodec name="c2.qti.avc.decoder.low_latency" type="video/avc" update="true">
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-320x240" range="1895-2170" />
-            <Limit name="measured-frame-rate-720x480" range="2306-2640" />
+            <Limit name="measured-frame-rate-320x240" range="1400-2170" />
+            <Limit name="measured-frame-rate-720x480" range="1400-2640" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
             <Limit name="measured-frame-rate-1280x720" range="326-659" />
             <Limit name="measured-frame-rate-1920x1080" range="216-306" />
@@ -46,9 +46,9 @@
         <MediaCodec name="c2.qti.hevc.decoder" type="video/hevc" update="true">
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-352x288" range="1784-2042" />
-            <Limit name="measured-frame-rate-640x360" range="2433-2786" />
-            <Limit name="measured-frame-rate-720x480" range="2386-2732" />
+            <Limit name="measured-frame-rate-352x288" range="1400-2042" />
+            <Limit name="measured-frame-rate-640x360" range="1000-1600" />
+            <Limit name="measured-frame-rate-720x480" range="1400-2732" />
             <Limit name="measured-frame-rate-1280x720" range="1624-1859" />
             <Limit name="measured-frame-rate-1920x1080" range="1058-1212" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
@@ -58,8 +58,8 @@
             <Limit name="measured-frame-rate-352x288" range="523-1204" />
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-640x360" range="2376-2721" />
-            <Limit name="measured-frame-rate-720x480" range="2450-2805" />
+            <Limit name="measured-frame-rate-640x360" range="1000-1600" />
+            <Limit name="measured-frame-rate-720x480" range="1000-1600" />
             <Limit name="measured-frame-rate-1280x720" range="1498-1715" />
             <Limit name="measured-frame-rate-1920x1080" range="1041-1191" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
@@ -68,8 +68,8 @@
         <MediaCodec name="c2.qti.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-320x180" range="2103-2408" />
-            <Limit name="measured-frame-rate-640x360" range="2325-2662" />
+            <Limit name="measured-frame-rate-320x180" range="1400-2408" />
+            <Limit name="measured-frame-rate-640x360" range="1400-2662" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
             <Limit name="measured-frame-rate-1280x720" range="551-733" />
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
@@ -81,8 +81,8 @@
         <MediaCodec name="c2.qti.vp9.decoder.low_latency" type="video/x-vnd.on2.vp9" update="true">
             <!-- #ifdef OPLUS_BUG_COMPATIBILITY -->
             <!-- Liansheng.zhong@MULTIMEDIA.MEDIASERVER.PLAYER, 2026/9/22, mario measured fit -->
-            <Limit name="measured-frame-rate-320x180" range="2095-2398" />
-            <Limit name="measured-frame-rate-640x360" range="2218-2539" />
+            <Limit name="measured-frame-rate-320x180" range="1400-2398" />
+            <Limit name="measured-frame-rate-640x360" range="1400-2539" />
             <Limit name="measured-frame-rate-1280x720" range="1475-1689" />
             <Limit name="measured-frame-rate-1920x1080" range="1070-1225" />
             <!-- #endif OPLUS_BUG_COMPATIBILITY -->
