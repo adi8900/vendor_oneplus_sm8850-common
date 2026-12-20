@@ -398,7 +398,6 @@ PRODUCT_PACKAGES += \
     libnspextensioncopyservice \
     libnspextensiongenericqnnservice \
     libnspframework \
-    liboemcrypto \
     libolc_vnd_vendor \
     liboplus_sensor_stats \
     libopluspal \
